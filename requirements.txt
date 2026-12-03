@@ -1,0 +1,8 @@
+streamlit==1.44.1
+python-dotenv==1.0.1
+langchain-community==0.3.31
+langchain-core==0.3.83
+langchain-text-splitters==0.3.11
+chromadb==1.5.5
+sentence-transformers==5.1.2
+pypdf==6.9.2

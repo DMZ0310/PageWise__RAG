@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-reader"
+version = "0.1.0"
+description = "Interactive Streamlit PDF question-answering app with local retrieval and Ollama-backed responses."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "streamlit==1.44.1",
+    "python-dotenv==1.0.1",
+    "langchain-community==0.3.31",
+    "langchain-core==0.3.83",
+    "langchain-text-splitters==0.3.11",
+    "chromadb==1.5.5",
+    "sentence-transformers==5.1.2",
+    "pypdf==6.9.2",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools]
+py-modules = [
+    "app",
+    "htmlTemplates",
+    "pdf_utils",
+    "rag",
+    "source_utils",
+    "ui",
+]
